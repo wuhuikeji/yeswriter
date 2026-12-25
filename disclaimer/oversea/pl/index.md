@@ -20,7 +20,7 @@ Ryzyko związane z korzystaniem z tej aplikacji ponosisz na własną odpowiedzia
 
 - **Zgodność z przepisami prawa**
 
-Korzystając z tej aplikacji, musisz przestrzegać wszystkich obowiązujących przepisów i regulacji prawnych. Nie możesz używać tej aplikacji do żadnych nielegalnych, sprzecznych z prawem lub naruszających prawa innych osób.
+Korzystając z tej aplikacji, musisz przestrzegać wszystkich obowiązujących przepisów i regulacji prawnych. Nie możesz używać tej aplikacji do celów nielegalnych, sprzecznych z prawem lub naruszających prawa innych osób.
 
 - **Zmiany w zrzeczeniu się odpowiedzialności**
 

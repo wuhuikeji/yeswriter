@@ -4,7 +4,7 @@ Standardbuch festlegen
 ---
 #### Schritte
 
-1. Gehen Sie zur Seite „Neueste“.
+1. Gehen Sie zur Seite „Kürzlich“.
 
 2. Tippen Sie auf „Mehr“.
 

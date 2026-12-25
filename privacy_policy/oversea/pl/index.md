@@ -1,10 +1,10 @@
 **Polityka prywatności**
 
-DragonNest stworzył aplikację YesWriter jako darmową aplikację. Ta USŁUGA jest udostępniana przez DragonNest bez opłat i ma być używana w obecnej formie.
+DragonNest opracował bezpłatną aplikację YesWriter i udostępnia tę Usługę bez opłat.
 
 Ta strona służy do poinformowania użytkowników o mojej polityce dotyczącej zbierania, wykorzystywania i ujawniania Danych Osobowych, jeśli ktoś zdecyduje się skorzystać z mojej Usługi.
 
-Jeśli zdecydujesz się skorzystać z mojej Usługi, zgadzasz się na zbieranie i wykorzystywanie informacji zgodnie z tą polityką. Dane Osobowe, które zbieram, są wykorzystywane do zapewnienia i ulepszania Usługi. Nie będę wykorzystywać ani udostępniać twoich informacji nikomu, z wyjątkiem przypadków opisanych w niniejszej Polityce prywatności.
+Jeśli zdecydujesz się skorzystać z mojej Usługi, zgadzasz się na zbieranie i wykorzystywanie informacji zgodnie z tą polityką. Dane Osobowe, które zbieram, są wykorzystywane do zapewnienia i ulepszania Usługi. Nie udostępniam nikomu twoich informacji poza przypadkami opisanymi w niniejszej Polityce prywatności.
 
 Terminy użyte w niniejszej Polityce prywatności mają takie same znaczenie, jak w naszych Warunkach, które są dostępne w aplikacji YesWriter, chyba że w tej Polityce prywatności określono inaczej.
 
@@ -28,9 +28,9 @@ Link do polityki prywatności dostawców usług zewnętrznych używanych przez a
 
 - **Uprawnienie do odczytu odcisków palców**: Prosimy o to uprawnienie, gdy ustawiasz blokadę odciskiem palca. Po uzyskaniu zgody możesz używać odcisku palca do odblokowywania aplikacji lub plików tekstowych.
 
-- **Dostęp do powiadomień**: Prosimy o to uprawnienie, gdy używasz funkcji powiadomień listy rzeczy do zrobienia. Po uzyskaniu zgody, elementy listy zadań będą wyświetlane w pasku powiadomień.
+- **Uprawnienie do wysyłania powiadomień**: Prosimy o to uprawnienie, gdy używasz funkcji powiadomień listy rzeczy do zrobienia. Po uzyskaniu zgody, elementy listy zadań będą wyświetlane w pasku powiadomień.
 
-- **Odczyt stanu połączenia WiFi**: Niektóre funkcje rozróżniają sieci WiFi i sieci danych, umożliwiając wykonywanie kopii zapasowych danych w sieciach WiFi w celu oszczędzania transferu danych.
+- **Odczyt stanu połączenia WiFi**: Niektóre funkcje rozróżniają sieci WiFi i mobilne połączenia danych, umożliwiając wykonywanie kopii zapasowych danych w sieciach WiFi w celu oszczędzania transferu danych.
 
 **Dane i kopie zapasowe**
 
@@ -54,11 +54,11 @@ Chcę poinformować użytkowników tej Usługi, że te strony trzecie mają dost
 
 **Bezpieczeństwo**
 
-Cenię sobie twoje zaufanie, jakim darzysz mnie, przekazując mi swoje Dane Osobowe, dlatego staramy się używać komercyjnie akceptowalnych środków ochrony tych danych. Pamiętaj jednak, że żadna metoda transmisji danych przez Internet ani metoda elektronicznego przechowywania nie jest w 100% bezpieczna i niezawodna, i nie mogę zagwarantować jej całkowitego bezpieczeństwa.
+Bezpieczeństwo przekazanych przez ciebie danych osobowych jest dla mnie bardzo ważne, dlatego staramy się chronić je za pomocą środków akceptowanych w praktyce handlowej. Pamiętaj jednak, że żadna metoda transmisji danych przez Internet ani metoda elektronicznego przechowywania nie jest w 100% bezpieczna i niezawodna, i nie mogę zagwarantować jej całkowitego bezpieczeństwa.
 
 **Linki do innych stron**
 
-Ta Usługa może zawierać linki do innych stron. Jeśli klikniesz w link strony trzeciej, zostaniesz przekierowany na tę stronę. Należy pamiętać, że te zewnętrzne strony nie są zarządzane przeze mnie. Dlatego gorąco zalecam zapoznanie się z Polityką prywatności tych witryn. Nie mam kontroli nad nimi i nie ponoszę odpowiedzialności za ich treści, polityki prywatności ani praktyki.
+Ta Usługa może zawierać linki do innych stron. Jeśli klikniesz w link strony trzeciej, zostaniesz przekierowany na tę stronę. Należy pamiętać, że te zewnętrzne strony nie są zarządzane przeze mnie. Dlatego gorąco zalecam zapoznanie się z Polityką prywatności tych witryn. Nie ponoszę odpowiedzialności za treści, polityki prywatności ani praktyki dotyczące witryn internetowych lub usług podmiotów trzecich.
 
 **Prywatność dzieci**
 

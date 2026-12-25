@@ -24,7 +24,7 @@ Saat menggunakan aplikasi ini, Anda harus mematuhi semua hukum dan peraturan yan
 
 - **Perubahan pada Ketentuan Penyangkalan**
 
-Kami berhak untuk mengubah atau memperbarui pernyataan penyangkalan ini kapan saja. Setiap perubahan akan dipublikasikan di halaman ini tanpa pemberitahuan sebelumnya. Oleh karena itu, harap periksa secara berkala pernyataan penyangkalan ini untuk informasi terbaru.
+Kami berhak untuk mengubah atau memperbarui pernyataan penyangkalan ini kapan saja. Setiap perubahan akan dipublikasikan di halaman ini tanpa pemberitahuan terpisah. Oleh karena itu, harap periksa secara berkala pernyataan penyangkalan ini untuk informasi terbaru.
 
 Dengan menggunakan aplikasi ini, Anda menyatakan setuju untuk mematuhi ketentuan di atas dan memahami risiko yang terkait dengan penggunaan aplikasi ini. Jika Anda memiliki pertanyaan atau kekhawatiran, jangan ragu untuk menghubungi kami melalui email berikut untuk penjelasan atau bantuan lebih lanjut.
 

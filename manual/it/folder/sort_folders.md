@@ -3,12 +3,12 @@
 Ordinare cartelle
 ---
 
-Vai alla pagina “Cartelle”, tocca “Ordina per” e seleziona il metodo desiderato.
+Nella scheda “Cartella”, tocca “Ordina per” e scegli il criterio di ordinamento.
 
 ![](imgs/folder_sorting.png)
 
 #### Ordinamento manuale
 
-Dopo aver selezionato “Ordinamento manuale”, tocca di nuovo “Ordinamento manuale”, quindi trascina le cartelle per regolarne l’ordine.
+Seleziona “Ordinamento manuale” nel menu “Ordina per”. Poi tocca il pulsante di ordinamento manuale che compare nella barra in alto e trascina le cartelle nell’ordine desiderato.
 
 ![](imgs/folder_sorting1.png)

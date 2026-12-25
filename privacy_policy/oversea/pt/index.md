@@ -1,10 +1,10 @@
 **Política de Privacidade**
 
-DragonNest desenvolveu o aplicativo YesWriter como um aplicativo gratuito. Este SERVIÇO é fornecido pela DragonNest sem custos e é destinado para uso "como está".
+A DragonNest desenvolveu o YesWriter como um aplicativo gratuito e oferece este Serviço sem custo.
 
 Esta página é usada para informar os visitantes sobre minhas políticas em relação à coleta, uso e divulgação de Informações Pessoais para quem decidir usar meu Serviço.
 
-Se você optar por usar meu Serviço, então você concorda com a coleta e uso de informações em conformidade com esta política. As Informações Pessoais que eu coleto são usadas para fornecer e melhorar o Serviço. Eu não usarei ou compartilharei suas informações com ninguém, exceto conforme descrito nesta Política de Privacidade.
+Se você optar por usar meu Serviço, então você concorda com a coleta e uso de informações em conformidade com esta política. As Informações Pessoais que eu coleto são usadas para fornecer e melhorar o Serviço. Não compartilharei suas informações com ninguém, exceto nos casos descritos nesta Política de Privacidade.
 
 Os termos usados nesta Política de Privacidade têm os mesmos significados que em nossos Termos e Condições, que podem ser acessados no YesWriter, a menos que definido de outra forma nesta Política de Privacidade.
 
@@ -28,7 +28,7 @@ Link para a política de privacidade dos provedores de serviços de terceiros us
 
 - **Permissão de leitura de impressão digital**: Solicitamos essa permissão quando você configura o bloqueio por impressão digital. Uma vez autorizado, você pode usar sua impressão digital para desbloquear o aplicativo ou arquivos de texto.
 
-- **Acesso a notificações**: Solicitamos essa permissão quando você usa o recurso de notificação da lista de tarefas. Uma vez autorizado, os itens da lista de tarefas aparecerão na barra de notificações.
+- **Permissão para enviar notificações**: Solicitamos essa permissão quando você usa o recurso de notificação da lista de tarefas. Uma vez autorizado, os itens da lista de tarefas aparecerão na barra de notificações.
 
 - **Ler o estado da conexão WiFi**: Alguns recursos distinguem entre redes WiFi e redes de dados móveis, permitindo backups de dados sob WiFi para economizar o uso de dados móveis.
 
@@ -38,7 +38,7 @@ Oferecemos duas opções de backup: backup local e backup na nuvem. Por padrão,
 
 **Dados de Registro**
 
-Gostaria de informá-lo que sempre que você usar meu Serviço, em caso de erro no aplicativo, eu coleto dados e informações (através de produtos de terceiros) no seu telefone chamados de Dados de Registro. Esses Dados de Registro podem incluir informações como o Protocolo de Internet ("IP") do seu dispositivo, nome do dispositivo, versão do sistema operacional, configuração do aplicativo ao utilizar meu Serviço, hora e data do uso do Serviço, e outras estatísticas.
+Gostaria de informá-lo que sempre que você usar meu Serviço, em caso de erro no aplicativo, eu coleto dados e informações (através de produtos de terceiros) no seu telefone chamados de Dados de Registro. Esses Dados de Registro podem incluir informações como o endereço IP do seu dispositivo, nome do dispositivo, versão do sistema operacional, configuração do aplicativo ao utilizar meu Serviço, hora e data do uso do Serviço, e outras estatísticas.
 
 **Cookies**
 
@@ -59,11 +59,11 @@ Quero informar aos usuários deste Serviço que esses terceiros têm acesso às 
 
 **Segurança**
 
-Valorizo sua confiança em nos fornecer suas Informações Pessoais, portanto, estamos nos esforçando para usar meios comercialmente aceitáveis para protegê-las. Mas lembre-se de que nenhum método de transmissão pela internet, ou método de armazenamento eletrônico é 100% seguro e confiável, e eu não posso garantir sua segurança absoluta.
+Dou muita importância à segurança das informações pessoais que você nos fornece e, por isso, nos esforçamos para protegê-las por meios comercialmente aceitáveis. Mas lembre-se de que nenhum método de transmissão pela internet, ou método de armazenamento eletrônico é 100% seguro e confiável, e eu não posso garantir sua segurança absoluta.
 
 **Links para Outros Sites**
 
-Este Serviço pode conter links para outros sites. Se você clicar em um link de terceiros, será direcionado para esse site. Observe que esses sites externos não são operados por mim. Portanto, recomendo fortemente que você revise a Política de Privacidade desses sites. Não tenho controle sobre, e não assumo responsabilidade pelo conteúdo, políticas de privacidade ou práticas de quaisquer sites ou serviços de terceiros.
+Este Serviço pode conter links para outros sites. Se você clicar em um link de terceiros, será direcionado para esse site. Observe que esses sites externos não são operados por mim. Portanto, recomendo fortemente que você revise a Política de Privacidade desses sites. Não assumo responsabilidade pelo conteúdo, pelas políticas de privacidade ou pelas práticas de sites ou serviços de terceiros.
 
 **Privacidade das Crianças**
 

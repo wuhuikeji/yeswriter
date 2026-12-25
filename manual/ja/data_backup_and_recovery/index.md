@@ -13,4 +13,6 @@
 
 - [バックアップファイルを管理](manage_backup_data.md)
 
+- [Nutstore を使ってクラウドへバックアップ](jianguoyun_backup.md)
+
 ![](imgs/entrance1.png)

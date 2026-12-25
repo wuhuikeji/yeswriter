@@ -1,80 +1,80 @@
-**Kebijakan Privasi**
+**Politique de confidentialité**
 
-DragonNest membangun aplikasi YesWriter sebagai aplikasi Gratis. LAYANAN ini disediakan oleh DragonNest tanpa biaya dan dimaksudkan untuk digunakan sebagaimana adanya.
+DragonNest a développé YesWriter et propose cette application gratuitement. DragonNest fournit ce service à titre gratuit.
 
-Halaman ini digunakan untuk memberi informasi kepada pengunjung mengenai kebijakan saya terkait pengumpulan, penggunaan, dan pengungkapan Informasi Pribadi bagi siapa saja yang memutuskan untuk menggunakan Layanan saya.
+Cette page informe les visiteurs de notre politique en matière de collecte, d’utilisation et de divulgation des données personnelles de toute personne qui choisit d’utiliser ce service.
 
-Jika Anda memilih untuk menggunakan Layanan saya, maka Anda setuju dengan pengumpulan dan penggunaan informasi sehubungan dengan kebijakan ini. Informasi Pribadi yang saya kumpulkan digunakan untuk menyediakan dan meningkatkan Layanan. Saya tidak akan menggunakan atau membagikan informasi Anda dengan siapa pun kecuali sebagaimana dijelaskan dalam Kebijakan Privasi ini.
+En choisissant d’utiliser ce service, vous acceptez que des informations soient recueillies et utilisées conformément à la présente politique. Les données personnelles que je recueille servent à fournir et à améliorer le service. Je ne communique vos informations à personne, sauf dans les cas décrits dans la présente politique de confidentialité.
 
-Istilah yang digunakan dalam Kebijakan Privasi ini memiliki arti yang sama seperti dalam Syarat dan Ketentuan kami, yang dapat diakses di YesWriter kecuali ditentukan lain dalam Kebijakan Privasi ini.
+Sauf définition contraire dans la présente politique de confidentialité, les termes qui y figurent ont le même sens que dans nos conditions générales, consultables dans YesWriter.
 
-**Pengumpulan dan Penggunaan Informasi**
+**Collecte et utilisation des informations**
 
-Untuk pengalaman yang lebih baik, saat menggunakan Layanan kami, saya mungkin meminta Anda untuk memberikan informasi tertentu yang dapat diidentifikasi secara pribadi. Informasi yang saya minta akan disimpan di perangkat Anda dan tidak akan dikumpulkan oleh saya dengan cara apa pun.
+Pour améliorer votre expérience lorsque vous utilisez notre service, je peux vous demander de fournir certaines informations permettant de vous identifier. Ces informations restent sur votre appareil et je ne les recueille d’aucune manière.
 
-Aplikasi ini menggunakan layanan pihak ketiga yang mungkin mengumpulkan informasi yang digunakan untuk mengidentifikasi Anda.
+L’application utilise des services tiers susceptibles de recueillir des informations permettant de vous identifier.
 
-Tautan ke kebijakan privasi dari penyedia layanan pihak ketiga yang digunakan oleh aplikasi ini:
+Vous pouvez consulter les politiques de confidentialité des prestataires tiers dont l’application utilise les services.
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+- [Services Google Play](https://www.google.com/policies/privacy/)
+- [Google Analytics pour Firebase](https://firebase.google.com/policies/analytics)
+- [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 
-**Izin yang Diminta**
+**Autorisations demandées**
 
-- **Akses baca dan tulis ke penyimpanan di folder eksternal yang ditentukan**: Ini bukan izin akses penuh. Aplikasi hanya akan menyimpan gambar yang diunduh pengguna, data cadangan, dan lain-lain di folder yang ditentukan. Aplikasi hanya akan memiliki izin baca dan tulis untuk direktori tersebut. Kami tidak akan mengakses konten file lain tanpa sepengetahuan Anda.
+- **Lecture et écriture dans un dossier précis du stockage externe** — Cette autorisation ne donne pas accès à l’ensemble de l’espace de stockage. L’application enregistre les images que vous téléchargez, les sauvegardes et les autres données de ce type uniquement dans le dossier désigné. Ses droits de lecture et d’écriture se limitent à ce dossier. Nous ne consultons le contenu d’aucun autre fichier à votre insu.
 
-- **Izin kamera**: Kami meminta izin ini ketika Anda menyisipkan gambar ke dalam teks dan menggunakan kamera untuk mengambil foto.
+- **Appareil photo** — Nous demandons cette autorisation lorsque vous utilisez l’appareil photo pour prendre une photo à insérer dans un texte.
 
-- **Izin membaca sidik jari**: Kami meminta izin ini ketika Anda mengatur kunci kata sandi sidik jari. Setelah disetujui, Anda dapat menggunakan sidik jari Anda untuk membuka aplikasi atau file teks.
+- **Lecture des empreintes digitales** — Nous demandons cette autorisation lorsque vous configurez le verrouillage par empreinte digitale. Une fois l’autorisation accordée, vous pouvez utiliser votre empreinte pour déverrouiller l’application ou des fichiers texte.
 
-- **Akses pemberitahuan**: Kami meminta izin ini ketika Anda menggunakan fitur pemberitahuan daftar tugas. Setelah disetujui, item daftar tugas akan muncul di bilah pemberitahuan.
+- **Envoi de notifications** — Nous demandons cette autorisation lorsque vous utilisez les notifications de tâches. Une fois l’autorisation accordée, vos tâches s’affichent dans la barre de notifications.
 
-- **Baca status koneksi WiFi**: Beberapa fitur membedakan antara jaringan WiFi dan jaringan data seluler, memungkinkan pencadangan data di bawah WiFi untuk menghemat penggunaan data.
+- **Consultation de l’état de la connexion Wi-Fi** — Certaines fonctionnalités distinguent les connexions Wi-Fi des connexions aux réseaux de données mobiles afin d’effectuer les sauvegardes en Wi-Fi et de limiter la consommation de données mobiles.
 
-**Data dan Cadangan**
+**Données et sauvegardes**
 
-Kami menyediakan dua opsi pencadangan: cadangan lokal dan cadangan cloud. Secara default, aplikasi tidak melakukan pencadangan otomatis. Aplikasi hanya mendukung penyimpanan cloud pihak ketiga sebagai ruang cadangan cloud Anda. Kami tidak menawarkan layanan penyimpanan cloud resmi, jadi Anda dapat mengonfigurasi layanan seperti Google Drive atau Dropbox sebagai ruang cadangan cloud Anda di dalam aplikasi. Data cadangan akan disimpan dalam format **.ywrs** di lokasi yang Anda tentukan, seperti di Google Drive Anda atau folder yang ditentukan di perangkat Anda.
+Vous pouvez sauvegarder vos données localement ou dans le cloud. Par défaut, l’application n’effectue aucune sauvegarde automatique. Pour les sauvegardes dans le cloud, l’application prend uniquement en charge les services de stockage tiers. Nous ne proposons pas notre propre service de stockage dans le cloud. Vous pouvez configurer un service tel que Google Drive ou Dropbox dans l’application. Les sauvegardes sont enregistrées au format **.ywrs** à l’emplacement de votre choix, par exemple dans votre espace Google Drive ou dans un dossier de votre appareil.
 
-**Data Log**
+**Données de journalisation**
 
-Saya ingin memberi tahu Anda bahwa setiap kali Anda menggunakan Layanan saya, dalam kasus kesalahan di aplikasi, saya mengumpulkan data dan informasi (melalui produk pihak ketiga) di ponsel Anda yang disebut Data Log. Data Log ini mungkin termasuk informasi seperti alamat Internet Protocol (“IP”) perangkat Anda, nama perangkat, versi sistem operasi, konfigurasi aplikasi saat menggunakan Layanan saya, waktu dan tanggal penggunaan Layanan, serta statistik lainnya.
+Si une erreur survient dans l’application pendant que vous utilisez mon service, je recueille sur votre téléphone, à l’aide de produits tiers, des informations appelées données de journalisation. Elles peuvent inclure l’adresse IP de votre appareil, son nom, la version de son système d’exploitation, la configuration de l’application au moment où vous utilisez le service, la date et l’heure d’utilisation du service ainsi que d’autres statistiques.
 
 **Cookies**
 
-Cookies adalah file dengan sejumlah kecil data yang biasanya digunakan sebagai pengidentifikasi unik anonim. File ini dikirim ke browser Anda dari situs web yang Anda kunjungi dan disimpan di memori internal perangkat Anda.
+Les cookies sont des fichiers contenant une petite quantité de données. Ils servent souvent d’identifiants uniques et anonymes. Les sites web que vous consultez les envoient à votre navigateur, qui les enregistre dans la mémoire interne de votre appareil.
 
-Layanan ini tidak secara eksplisit menggunakan "cookies" ini. Namun, aplikasi dapat menggunakan kode dan pustaka pihak ketiga yang menggunakan "cookies" untuk mengumpulkan informasi dan meningkatkan layanan mereka. Anda memiliki opsi untuk menerima atau menolak cookie ini dan mengetahui kapan cookie dikirim ke perangkat Anda. Jika Anda memilih untuk menolak cookie kami, Anda mungkin tidak dapat menggunakan beberapa bagian dari Layanan ini.
+Ce service n’utilise pas explicitement de cookies. L’application peut toutefois utiliser du code et des bibliothèques de tiers qui se servent de cookies pour recueillir des informations et améliorer leurs services. Vous pouvez accepter ou refuser ces cookies et être informé de leur envoi à votre appareil. Si vous refusez nos cookies, il se peut que vous ne puissiez pas utiliser certaines parties du service.
 
-**Penyedia Layanan**
+**Prestataires de services**
 
-Saya dapat mempekerjakan perusahaan dan individu pihak ketiga karena alasan berikut:
+Je peux faire appel à des entreprises ou à des particuliers pour les raisons suivantes.
 
-*   Untuk memfasilitasi Layanan kami;
-*   Untuk menyediakan Layanan atas nama kami;
-*   Untuk melakukan layanan terkait Layanan; atau
-*   Untuk membantu kami dalam menganalisis bagaimana Layanan kami digunakan.
+- Faciliter le fonctionnement de notre service.
+- Fournir le service en notre nom.
+- Effectuer des prestations liées au service.
+- Nous aider à analyser l’utilisation de notre service.
 
-Saya ingin memberi tahu pengguna Layanan ini bahwa pihak ketiga ini memiliki akses ke Informasi Pribadi mereka. Alasannya adalah untuk melaksanakan tugas yang diberikan kepada mereka atas nama kami. Namun, mereka diwajibkan untuk tidak mengungkapkan atau menggunakan informasi tersebut untuk tujuan lain.
+Ces tiers ont accès à vos données personnelles afin de s’acquitter des tâches qui leur sont confiées en notre nom. Ils sont toutefois tenus de ne pas divulguer ces informations ni de les utiliser à d’autres fins.
 
-**Keamanan**
+**Sécurité**
 
-Saya menghargai kepercayaan Anda dalam memberikan Informasi Pribadi Anda kepada kami, oleh karena itu kami berupaya menggunakan cara-cara yang dapat diterima secara komersial untuk melindunginya. Namun ingatlah bahwa tidak ada metode transmisi melalui internet, atau metode penyimpanan elektronik yang 100% aman dan andal, dan saya tidak dapat menjamin keamanannya secara mutlak.
+J’accorde une grande importance à la sécurité des données personnelles que vous nous confiez. Nous nous efforçons donc de les protéger par des moyens commercialement acceptables. Gardez toutefois à l’esprit qu’aucune méthode de transmission sur Internet ni de stockage électronique n’est sûre et fiable à 100 %. Je ne peux donc pas garantir une sécurité absolue.
 
-**Tautan ke Situs Lain**
+**Liens vers d’autres sites**
 
-Layanan ini mungkin berisi tautan ke situs lain. Jika Anda mengklik tautan pihak ketiga, Anda akan diarahkan ke situs tersebut. Perlu diingat bahwa situs eksternal ini tidak dioperasikan oleh saya. Oleh karena itu, saya sangat menyarankan Anda untuk meninjau Kebijakan Privasi dari situs web tersebut. Saya tidak memiliki kendali atas dan tidak bertanggung jawab atas konten, kebijakan privasi, atau praktik situs atau layanan pihak ketiga mana pun.
+Ce service peut contenir des liens vers d’autres sites. Si vous cliquez sur un lien vers un site tiers, vous serez redirigé vers ce site. Je n’exploite pas ces sites externes et vous recommande vivement de consulter leur politique de confidentialité. Je décline toute responsabilité quant au contenu, aux politiques de confidentialité et aux pratiques des sites ou services tiers.
 
-**Privasi Anak-Anak**
+**Protection de la vie privée des enfants**
 
-Layanan ini tidak ditujukan untuk siapa pun yang berusia di bawah 13 tahun. Saya tidak dengan sengaja mengumpulkan informasi yang dapat diidentifikasi secara pribadi dari anak-anak di bawah 13 tahun. Jika saya menemukan bahwa seorang anak di bawah 13 tahun telah memberikan saya informasi pribadi, saya akan segera menghapusnya dari server kami. Jika Anda adalah orang tua atau wali dan Anda menyadari bahwa anak Anda telah memberikan informasi pribadi kepada kami, harap hubungi saya agar saya dapat mengambil tindakan yang diperlukan.
+Ces services ne s’adressent pas aux personnes de moins de 13 ans. Je ne recueille pas sciemment d’informations permettant d’identifier des enfants de moins de 13 ans. Si je découvre qu’un enfant de moins de 13 ans m’a transmis des données personnelles, je les supprime immédiatement de nos serveurs. Si vous êtes parent ou responsable légal d’un enfant et apprenez que celui-ci nous a communiqué des données personnelles, veuillez me contacter afin que je puisse prendre les mesures nécessaires.
 
-**Perubahan pada Kebijakan Privasi Ini**
+**Modifications de la politique de confidentialité**
 
-Saya dapat memperbarui Kebijakan Privasi kami dari waktu ke waktu. Dengan demikian, Anda disarankan untuk meninjau halaman ini secara berkala untuk mengetahui perubahan apa pun. Saya akan memberi tahu Anda tentang perubahan apa pun dengan memposting Kebijakan Privasi baru di halaman ini.
+Je peux mettre à jour notre politique de confidentialité de temps à autre. Je vous recommande donc de consulter régulièrement cette page pour prendre connaissance des éventuelles modifications. Je vous informerai de tout changement en publiant la nouvelle politique de confidentialité sur cette page.
 
-Kebijakan ini berlaku mulai 01 Oktober 2024.
+Cette politique est en vigueur depuis le 1er octobre 2024.
 
-**Hubungi Kami**
+**Nous contacter**
 
-Jika Anda memiliki pertanyaan atau saran tentang Kebijakan Privasi saya, jangan ragu untuk menghubungi saya di yeswriter.app@gmail.com.
+Si vous avez des questions ou des suggestions concernant ma politique de confidentialité, vous pouvez me contacter à l’adresse yeswriter.app@gmail.com.

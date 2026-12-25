@@ -4,11 +4,11 @@ Establecer libro predeterminado
 ---
 #### Pasos
 
-1. Ve a la página «Últimos».
+1. Ve a la página «Reciente».
 
 2. Toca «Más».
 
-3. Selecciona «Cambiar libro predeterminado».
+3. Selecciona «Cambiar Libro Predeterminado».
 
 ![](imgs/switch_default_book.png)
 

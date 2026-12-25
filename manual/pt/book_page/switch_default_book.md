@@ -4,11 +4,11 @@ Definir livro padrão
 ---
 #### Etapas
 
-1. Acesse a página “Mais recentes”.
+1. Acesse a página “Recentes”.
 
 2. Toque em “Mais”.
 
-3. Selecione “Alterar livro padrão”.
+3. Selecione “Mudar Livro Padrão”.
 
 ![](imgs/switch_default_book.png)
 

@@ -3,12 +3,12 @@
 Ordner sortieren
 ---
 
-Gehen Sie zur Seite „Ordner“, tippen Sie auf „Sortieren nach“ und wählen Sie die gewünschte Sortiermethode.
+Öffnen Sie den Tab „Ordner“, tippen Sie auf „Sortieren nach“ und wählen Sie die gewünschte Sortiermethode.
 
 ![](imgs/folder_sorting.png)
 
 #### Manuell sortieren
 
-Nachdem Sie „Manuell sortieren“ ausgewählt haben, tippen Sie erneut auf „Manuell sortieren“ und ziehen Sie die Ordner, um ihre Reihenfolge anzupassen.
+Wählen Sie im Menü „Sortieren nach“ die Option „Manuelle Sortierung“. Tippen Sie dann oben auf die eingeblendete Schaltfläche für die manuelle Sortierung und ziehen Sie die Ordner in die gewünschte Reihenfolge.
 
 ![](imgs/folder_sorting1.png)

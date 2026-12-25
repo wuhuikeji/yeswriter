@@ -3,12 +3,12 @@
 Sort Folders
 ---
 
-Go to the Folders page, tap Sort By, and select the sorting method you need.
+On the **Folder** tab, tap **Sort By** and choose a sorting method.
 
 ![](imgs/folder_sorting.png)
 
 #### Manual Sorting
 
-After selecting Manual Sorting, tap Manual Sorting again, then drag folders to adjust their order.
+Select **Manual Sorting** from the **Sort By** menu. Then tap the manual sorting button that appears in the top bar and drag the folders into the order you want.
 
 ![](imgs/folder_sorting1.png)

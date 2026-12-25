@@ -4,7 +4,7 @@ YesWriter uygulamasını (bundan sonra "uygulama" olarak anılacaktır) kullanma
 
 - **Veri Güvenliği ve Gizliliği**
 
-Uygulama yerel veri kilitleme işlevi sunmaktadır, ancak bu işlevin yalnızca yerel cihazlardaki veriler için geçerli olduğunu lütfen unutmayın. Veri kilitleme etkinleştirildiğinde, veriler yerel cihazda şifrelenerek korunacaktır, ancak veri yedekleme, geri yükleme veya dışa aktarma işlemleri sırasında kilit durumu senkronize edilmeyecektir. Bu, metin dosyalarını kilitledikten sonra yedeklediğinizde, bu metin dosyalarını başka bir cihazda geri yüklediğinizde içeriklerini tekrar açmanıza gerek kalmayacağı anlamına gelir. Bu nedenle, bu işlemleri gerçekleştirmeden önce verilerinizi güvende tutmak için gerekli önlemleri almalı ve ilgili riskleri tam olarak anlamalısınız, aksi takdirde veri kaybı veya sızıntısıyla karşılaşabilirsiniz.
+Uygulama yerel veri kilitleme işlevi sunmaktadır, ancak bu işlevin yalnızca yerel cihazlardaki veriler için geçerli olduğunu lütfen unutmayın. Veri kilitleme etkinleştirildiğinde, veriler yerel cihazda şifrelenerek korunacaktır, ancak veri yedekleme, geri yükleme veya dışa aktarma işlemleri sırasında kilit durumu senkronize edilmeyecektir. Yani kilitleyip yedeklediğiniz metin dosyalarını başka bir cihazda geri yüklediğinizde, içeriklerini görmek için dosyaların kilidini yeniden açmanız gerekmez. Bu nedenle, bu işlemleri gerçekleştirmeden önce verilerinizi güvende tutmak için gerekli önlemleri almalı ve ilgili riskleri tam olarak anlamalısınız, aksi takdirde veri kaybı veya sızıntısıyla karşılaşabilirsiniz.
 
 - **Veri Yedekleme ve Geri Yükleme**
 
@@ -12,7 +12,7 @@ Uygulama, veri yedekleme ve geri yükleme işlevi sunmaktadır, ancak bu işlevl
 
 - **Premium Özellikler**
 
-Uygulama içinde premium özelliklerin kilidini açmak için satın alma imkanı bulunmaktadır. Premium özellikleri satın alan kullanıcılar, ek özellikler ve işlevlerden faydalanacaktır. Ancak, premium özellikleri satın almak, uygulamanın hiç hatası veya kusuru olmadığı anlamına gelmez. Premium özelliklerin kalitesini sağlamak için elimizden geleni yapacağız, ancak işlevselliği veya uygunluğu konusunda herhangi bir açık veya örtük garanti vermiyoruz.
+Uygulama içinde premium özelliklerin kilidini açmak için satın alma imkanı bulunmaktadır. Premium özellikleri satın alan kullanıcılar, ek özellikler ve işlevlerden faydalanacaktır. Ancak, premium özellikleri satın almak, uygulamanın hiç hatası veya kusuru olmadığı anlamına gelmez. Premium özelliklerin kalitesini sağlamak için elimizden geleni yapacağız, ancak bu özelliklerin kullanılabilirliği veya amacınıza uygunluğu konusunda herhangi bir açık veya örtük garanti vermiyoruz.
 
 - **Kullanım Riski ve Sorumluluğu**
 

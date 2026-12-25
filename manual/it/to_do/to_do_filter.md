@@ -2,6 +2,6 @@
 
 Filtrare attività
 ---
-Nella pagina “Attività” puoi filtrare le attività per tempo, priorità e testo collegato.
+Nella scheda “Da fare” puoi filtrare le attività per tempo, priorità e testo collegato.
 
 ![](imgs/to_do_filter.png)

@@ -6,7 +6,7 @@ Jianguoyun provides free cloud storage. You can back up your data to Jianguoyun 
 
 ### Steps
 
-Open the Jianguoyun website and register or sign in with the web version.
+Open the [Jianguoyun website](https://www.jianguoyun.com/) and register or sign in with the web version.
 
 (If you open Jianguoyun on a phone, choose Log in to Web Version. If you do not have an account, create one first. After signing in, switch to the Me tab at the bottom and tap Request Desktop Site to enter the desktop web page.)
 

@@ -4,7 +4,7 @@ Bem-vindo ao YesWriter (doravante referido como "aplicativo"). Antes de começar
 
 - **Segurança de dados e privacidade**
 
-O aplicativo oferece a função de bloqueio de dados locais, mas observe que esta função se aplica apenas aos dados no dispositivo local. Ao ativar o bloqueio de dados, os dados serão protegidos por criptografia no dispositivo local, mas o estado de bloqueio não será sincronizado durante operações de backup, restauração ou exportação de dados. Isso significa que, após bloquear arquivos de texto e fazer backup deles, ao restaurá-los em outro dispositivo, você poderá acessá-los sem desbloquear novamente. Portanto, certifique-se da segurança de seus dados e esteja ciente dos riscos envolvidos para evitar perda ou vazamento de dados.
+O aplicativo oferece a função de bloqueio de dados locais, mas observe que esta função se aplica apenas aos dados no dispositivo local. Ao ativar o bloqueio de dados, os dados serão protegidos por criptografia no dispositivo local, mas o estado de bloqueio não será sincronizado durante operações de backup, restauração ou exportação de dados. Isso significa que, após bloquear arquivos de texto e fazer backup deles, ao restaurá-los em outro dispositivo, você poderá acessá-los sem desbloquear novamente. Portanto, antes de realizar essas operações, certifique-se de que seus dados estão seguros e de que compreende plenamente os riscos envolvidos para evitar perda ou vazamento de dados.
 
 - **Backup e restauração de dados**
 

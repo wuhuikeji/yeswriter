@@ -1,10 +1,10 @@
 **Informativa sulla Privacy**
 
-DragonNest ha sviluppato l'app YesWriter come un'app gratuita. Questo SERVIZIO è fornito da DragonNest senza alcun costo ed è destinato all'uso "così com'è".
+DragonNest ha sviluppato YesWriter come applicazione gratuita e fornisce questo servizio gratuitamente.
 
 Questa pagina è utilizzata per informare i visitatori riguardo alle mie politiche sulla raccolta, l'uso e la divulgazione di Informazioni Personali per chiunque decida di utilizzare il mio Servizio.
 
-Se scegli di utilizzare il mio Servizio, accetti la raccolta e l'uso delle informazioni in relazione a questa politica. Le Informazioni Personali che raccolgo vengono utilizzate per fornire e migliorare il Servizio. Non utilizzerò né condividerò le tue informazioni con nessuno, salvo quanto descritto in questa Informativa sulla Privacy.
+Se scegli di utilizzare il mio Servizio, accetti la raccolta e l'uso delle informazioni in relazione a questa politica. Le Informazioni Personali che raccolgo vengono utilizzate per fornire e migliorare il Servizio. Non condividerò le tue informazioni con nessuno, salvo nei casi descritti nella presente Informativa sulla Privacy.
 
 I termini utilizzati in questa Informativa sulla Privacy hanno lo stesso significato dei nostri Termini e Condizioni, accessibili su YesWriter, salvo quanto diversamente definito nella presente Informativa sulla Privacy.
 
@@ -22,13 +22,13 @@ Collegamenti all'informativa sulla privacy dei fornitori di servizi di terze par
 
 **Permessi Richiesti**
 
-- **Accesso in lettura e scrittura alla memoria in una cartella esterna specificata**: Questo non è un permesso di accesso completo. L'applicazione memorizzerà solo immagini scaricate dagli utenti, dati di backup, ecc., in una cartella specificata. L'applicazione avrà permessi di lettura e scrittura solo per quella directory. Non accederemo a nessun altro contenuto del file senza la tua conoscenza.
+- **Accesso in lettura e scrittura alla memoria in una cartella esterna specificata**: Questo non è un permesso di accesso completo. L'applicazione memorizzerà solo immagini scaricate dagli utenti, dati di backup, ecc., in una cartella specificata. L'applicazione avrà permessi di lettura e scrittura solo per quella directory. Non accederemo al contenuto di altri file a tua insaputa.
 
 - **Permesso della fotocamera**: Richiediamo questo permesso quando inserisci un'immagine nel testo e utilizzi la fotocamera per scattare una foto.
 
 - **Permesso di lettura delle impronte digitali**: Richiediamo questo permesso quando configuri il blocco con impronta digitale. Una volta autorizzato, puoi utilizzare l'impronta digitale per sbloccare l'applicazione o i file di testo.
 
-- **Accesso alle notifiche**: Richiediamo questo permesso quando utilizzi la funzione di notifica dell'elenco delle cose da fare. Una volta autorizzato, gli elementi dell'elenco verranno visualizzati nella barra delle notifiche.
+- **Autorizzazione a inviare notifiche**: Richiediamo questo permesso quando utilizzi la funzione di notifica dell'elenco delle cose da fare. Una volta autorizzato, gli elementi dell'elenco verranno visualizzati nella barra delle notifiche.
 
 - **Lettura dello stato della connessione WiFi**: Alcune funzionalità distinguono tra rete WiFi e dati mobili, consentendo backup dei dati sotto WiFi per risparmiare traffico dati.
 
@@ -59,11 +59,11 @@ Voglio informare gli utenti di questo Servizio che queste terze parti hanno acce
 
 **Sicurezza**
 
-Apprezzo la tua fiducia nel fornirci le tue Informazioni Personali, per questo ci impegniamo a utilizzare mezzi commercialmente accettabili per proteggerle. Ma ricorda che nessun metodo di trasmissione su internet o metodo di archiviazione elettronica è sicuro e affidabile al 100%, e non posso garantire la sua sicurezza assoluta.
+Tengo molto alla sicurezza dei dati personali che ci fornisci, perciò ci impegniamo a proteggerli con mezzi commercialmente accettabili. Ma ricorda che nessun metodo di trasmissione su internet o metodo di archiviazione elettronica è sicuro e affidabile al 100%, e non posso garantire la sua sicurezza assoluta.
 
 **Link ad Altri Siti**
 
-Questo Servizio potrebbe contenere link ad altri siti. Se fai clic su un link di terze parti, verrai indirizzato a quel sito. Nota che questi siti esterni non sono gestiti da me. Pertanto, ti consiglio vivamente di consultare l'Informativa sulla Privacy di questi siti web. Non ho alcun controllo e non mi assumo alcuna responsabilità per i contenuti, le politiche sulla privacy o le pratiche di siti o servizi di terze parti.
+Questo Servizio potrebbe contenere link ad altri siti. Se fai clic su un link di terze parti, verrai indirizzato a quel sito. Nota che questi siti esterni non sono gestiti da me. Pertanto, ti consiglio vivamente di consultare l'Informativa sulla Privacy di questi siti web. Non mi assumo alcuna responsabilità per i contenuti, le politiche sulla privacy o le pratiche di siti o servizi di terze parti.
 
 **Privacy dei Bambini**
 

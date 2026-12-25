@@ -2,28 +2,17 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <script type="text/javascript">
-        //  = "http://www.baidu.com"
-        urlParams = new URLSearchParams(window.location.search);
-        lang = urlParams.get('lang')
-        console.log(lang)
-        if (lang) {
-            if (lang.startsWith("zh")) {
-                    if (lang.startsWith("zh-cn")) {
-                         window.location.href = "zh"
-                    } else {
-                         window.location.href = "zh-tw"
-                    }
-            } else {
-                window.location.href = "index_default"
-            }
-        } else {
-            window.location.href = "index_default"
+    <title>YesWriter Privacy Policy</title>
+    <script>
+        const tag = (new URLSearchParams(location.search).get('lang') || '').toLowerCase().replace(/_/g, '-')
+        const code = tag.split('-')[0]
+        let page = 'index_default'
+        if (code === 'zh') {
+            const traditional = !tag.includes('-hans') && /-(hant|hk|mo|tw)(-|$)/.test(tag)
+            page = traditional ? 'zh-tw' : 'zh'
         }
+        location.replace(page)
     </script>
-    <title>Title</title>
 </head>
-<body>
-
-</body>
+<body></body>
 </html>

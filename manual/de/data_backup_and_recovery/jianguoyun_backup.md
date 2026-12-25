@@ -6,7 +6,7 @@ Jianguoyun bietet kostenlosen Cloud-Speicher. Sie können Ihre Daten für eine s
 
 ### Schritte
 
-Öffnen Sie die Jianguoyun-Website und registrieren Sie sich oder melden Sie sich über die Webversion an.
+Öffnen Sie die [Jianguoyun-Website](https://www.jianguoyun.com/) und registrieren Sie sich oder melden Sie sich über die Webversion an.
 
 (Wenn Sie Jianguoyun auf einem Telefon öffnen, wählen Sie „Bei der Webversion anmelden“. Wenn Sie kein Konto haben, erstellen Sie zuerst eines. Wechseln Sie nach der Anmeldung unten zum Tab „Ich“ und tippen Sie auf „Desktop-Website anfordern“, um die Desktop-Webseite zu öffnen.)
 

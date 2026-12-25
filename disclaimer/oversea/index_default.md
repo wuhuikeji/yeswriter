@@ -24,7 +24,7 @@ When using this Application, you must comply with all applicable laws and regula
 
 - **Changes to the Disclaimer**
 
-We reserve the right to modify or update this disclaimer at any time. Any changes will be posted on this page without prior notice. Therefore, please check this disclaimer periodically to stay informed of the latest updates.
+We reserve the right to modify or update this disclaimer at any time. We will post changes on this page without separate notice. Therefore, please check this disclaimer periodically to stay informed of the latest updates.
 
 By using this Application, you agree to abide by the above provisions and understand the risks associated with using this Application. If you have any questions or concerns, please feel free to contact us via the email below for further explanation or assistance.
 

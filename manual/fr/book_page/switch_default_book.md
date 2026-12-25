@@ -4,11 +4,11 @@ Définir le livre par défaut
 ---
 #### Étapes
 
-1. Accédez à la page « Derniers ».
+1. Accédez à la page « Récent ».
 
 2. Touchez « Plus ».
 
-3. Sélectionnez « Changer le livre par défaut ».
+3. Sélectionnez « Changer le Livre par Défaut ».
 
 ![](imgs/switch_default_book.png)
 

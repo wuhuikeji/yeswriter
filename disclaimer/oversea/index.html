@@ -2,50 +2,22 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <script type="text/javascript">
-        //  = "http://www.baidu.com"
-        urlParams = new URLSearchParams(window.location.search);
-        lang = urlParams.get('lang')
-        console.log(lang)
-        if (lang) {
-            if (lang.startsWith("zh")) {
-                    if (lang.startsWith("zh-cn")) {
-                         window.location.href = "zh"
-                    } else {
-                         window.location.href = "zh-tw"
-                    }
-            } else if (lang.startsWith("de")) {
-                window.location.href = "de"
-            } else if (lang.startsWith("in")) {
-                window.location.href = "in"
-            } else if (lang.startsWith("it")) {
-                window.location.href = "it"
-            } else if (lang.startsWith("ru")) {
-                window.location.href = "ru"
-            } else if (lang.startsWith("tr")) {
-                window.location.href = "tr"
-            } else if (lang.startsWith("pl")) {
-                window.location.href = "pl"
-            } else if (lang.startsWith("ja")) {
-                window.location.href = "ja"
-            } else if (lang.startsWith("ko")) {
-                window.location.href = "ko"
-            } else if (lang.startsWith("fr")) {
-                window.location.href = "fr"
-            } else if (lang.startsWith("pt")) {
-                window.location.href = "pt"
-            } else if (lang.startsWith("ar")) {
-                window.location.href = "ar"
-            } else {
-                window.location.href = "index_default"
-            }
-        } else {
-            window.location.href = "index_default"
+    <title>YesWriter Disclaimer</title>
+    <script>
+        const tag = (new URLSearchParams(location.search).get('lang') || '').toLowerCase().replace(/_/g, '-')
+        const code = tag.split('-')[0]
+        let page = 'index_default'
+        // 只跳转到本站已有译本，兼容 Android 新旧语言代码。
+        const available = new Set(["ar", "bn", "cs", "de", "es", "fa", "fr", "hi", "hu", "in", "it", "iw", "ja", "ko", "lt", "ms", "my", "nb", "nl", "pl", "pt", "ro", "ru", "sv", "th", "tr", "uk", "vi"])
+        const aliases = new Map([['id', 'in'], ['he', 'iw'], ['no', 'nb']])
+        const language = aliases.get(code) || code
+        if (available.has(language)) page = language
+        if (code === 'zh') {
+            const traditional = !tag.includes('-hans') && /-(hant|hk|mo|tw)(-|$)/.test(tag)
+            page = traditional ? 'zh-tw' : 'zh'
         }
+        location.replace(page)
     </script>
-    <title>Title</title>
 </head>
-<body>
-
-</body>
+<body></body>
 </html>

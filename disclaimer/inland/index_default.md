@@ -28,6 +28,8 @@ We reserve the right to modify or update this disclaimer at any time. Any modifi
 
 By using this Application, you agree to comply with the above provisions and understand the risks associated with using this Application. If you have any questions or concerns, please feel free to contact us via the following email for further clarification or assistance.
 
+wuhuixiezuo@163.com
+
 Publication Date: November 24, 2025
 
 Effective Date: November 24, 2025

@@ -1,10 +1,10 @@
 **Kebijakan Privasi**
 
-DragonNest membangun aplikasi YesWriter sebagai aplikasi gratis. LAYANAN ini disediakan oleh DragonNest tanpa biaya dan dimaksudkan untuk digunakan apa adanya.
+DragonNest membangun aplikasi YesWriter sebagai aplikasi gratis. Layanan ini disediakan oleh DragonNest tanpa biaya.
 
 Halaman ini digunakan untuk memberitahukan pengunjung mengenai kebijakan saya terkait pengumpulan, penggunaan, dan pengungkapan Informasi Pribadi jika ada yang memutuskan untuk menggunakan Layanan saya.
 
-Jika Anda memilih untuk menggunakan Layanan saya, maka Anda setuju dengan pengumpulan dan penggunaan informasi yang berkaitan dengan kebijakan ini. Informasi Pribadi yang saya kumpulkan digunakan untuk menyediakan dan meningkatkan Layanan. Saya tidak akan menggunakan atau membagikan informasi Anda dengan siapa pun kecuali sebagaimana dijelaskan dalam Kebijakan Privasi ini.
+Jika Anda memilih untuk menggunakan Layanan saya, maka Anda setuju dengan pengumpulan dan penggunaan informasi yang berkaitan dengan kebijakan ini. Informasi Pribadi yang saya kumpulkan digunakan untuk menyediakan dan meningkatkan Layanan. Saya tidak akan membagikan informasi Anda dengan siapa pun kecuali sebagaimana dijelaskan dalam Kebijakan Privasi ini.
 
 Istilah yang digunakan dalam Kebijakan Privasi ini memiliki arti yang sama seperti dalam Syarat dan Ketentuan kami, yang dapat diakses di YesWriter kecuali jika ditentukan lain dalam Kebijakan Privasi ini.
 
@@ -28,7 +28,7 @@ Tautan ke kebijakan privasi penyedia layanan pihak ketiga yang digunakan oleh ap
 
 - **Izin pembacaan sidik jari**: Kami meminta izin ini saat Anda mengatur kunci kata sandi sidik jari. Setelah diotorisasi, Anda dapat menggunakan sidik jari Anda untuk membuka kunci aplikasi atau file teks.
 
-- **Akses notifikasi**: Kami meminta izin ini saat Anda menggunakan fitur notifikasi daftar tugas. Setelah diotorisasi, item daftar tugas akan muncul di bilah notifikasi.
+- **Izin mengirim notifikasi tugas**: Kami meminta izin ini saat Anda menggunakan fitur notifikasi daftar tugas. Setelah diotorisasi, item daftar tugas akan muncul di bilah notifikasi.
 
 - **Membaca status koneksi WiFi**: Beberapa fitur membedakan antara jaringan WiFi dan data seluler, memungkinkan cadangan data di bawah WiFi untuk menghemat penggunaan data.
 
@@ -63,7 +63,7 @@ Saya menghargai kepercayaan Anda dalam memberikan Informasi Pribadi Anda kepada 
 
 **Tautan ke Situs Lain**
 
-Layanan ini mungkin berisi tautan ke situs lain. Jika Anda mengklik tautan pihak ketiga, Anda akan diarahkan ke situs tersebut. Perlu dicatat bahwa situs eksternal ini tidak dioperasikan oleh saya. Oleh karena itu, saya sangat menyarankan Anda untuk meninjau Kebijakan Privasi situs web ini. Saya tidak memiliki kontrol atas dan tidak bertanggung jawab atas konten, kebijakan privasi, atau praktik situs atau layanan pihak ketiga mana pun.
+Layanan ini mungkin berisi tautan ke situs lain. Jika Anda mengklik tautan pihak ketiga, Anda akan diarahkan ke situs tersebut. Perlu dicatat bahwa situs eksternal ini tidak dioperasikan oleh saya. Oleh karena itu, saya sangat menyarankan Anda untuk meninjau Kebijakan Privasi situs web ini. Saya tidak bertanggung jawab atas konten, kebijakan privasi, atau praktik situs atau layanan pihak ketiga mana pun.
 
 **Privasi Anak-Anak**
 

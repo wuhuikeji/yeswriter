@@ -1,10 +1,10 @@
 **Gizlilik Politikası**
 
-DragonNest, YesWriter uygulamasını ücretsiz bir uygulama olarak geliştirdi. Bu HİZMET, DragonNest tarafından herhangi bir ücret talep edilmeden sağlanmakta olup, olduğu gibi kullanılması amaçlanmıştır.
+DragonNest, YesWriter uygulamasını ücretsiz bir uygulama olarak geliştirmiştir ve bu hizmeti ücretsiz olarak sunmaktadır.
 
 Bu sayfa, hizmetimi kullanmaya karar veren ziyaretçileri Kişisel Bilgilerin toplanması, kullanılması ve ifşa edilmesi konusundaki politikalarım hakkında bilgilendirmek amacıyla kullanılmaktadır.
 
-Hizmetimi kullanmayı seçerseniz, bu politikaya uygun olarak bilgi toplanmasını ve kullanılmasını kabul etmiş olursunuz. Topladığım Kişisel Bilgiler, hizmeti sağlamak ve geliştirmek için kullanılacaktır. Bilgilerinizi, bu Gizlilik Politikasında açıklandığı şekilde başka kişilerle paylaşmak dışında herhangi bir amaçla kullanmayacağım.
+Hizmetimi kullanmayı seçerseniz, bu politikaya uygun olarak bilgi toplanmasını ve kullanılmasını kabul etmiş olursunuz. Topladığım Kişisel Bilgiler, hizmeti sağlamak ve geliştirmek için kullanılacaktır. Bu Gizlilik Politikasında açıklanan durumlar dışında bilgilerinizi kimseyle paylaşmam.
 
 Bu Gizlilik Politikasında kullanılan terimler, aksi belirtilmedikçe, YesWriter'da erişilebilen Hüküm ve Koşullarımızdaki anlamlarla aynıdır.
 
@@ -28,7 +28,7 @@ Uygulama tarafından kullanılan üçüncü taraf hizmet sağlayıcılarının g
 
 - **Parmak izi okuma izni**: Parmak izi kilidi ayarladığınızda bu izni talep ederiz. Yetkilendirildikten sonra, uygulamayı veya metin dosyalarını açmak için parmak izinizi kullanabilirsiniz.
 
-- **Bildirim erişimi**: Yapılacaklar listesi bildirim özelliğini kullandığınızda bu izni talep ederiz. Yetkilendirildikten sonra, yapılacaklar listesi öğeleri bildirim çubuğunda görünecektir.
+- **Bildirim gönderme izni**: Yapılacaklar listesi bildirim özelliğini kullandığınızda bu izni talep ederiz. Yetkilendirildikten sonra, yapılacaklar listesi öğeleri bildirim çubuğunda görünecektir.
 
 - **WiFi bağlantı durumu okuma**: Bazı özellikler, WiFi ağı ve mobil veri ağları arasında ayrım yapar ve veri tasarrufu sağlamak için WiFi altında veri yedeklemeleri yapılmasını sağlar.
 
@@ -59,11 +59,11 @@ Bu hizmetin kullanıcılarını bilgilendirmek isterim ki, bu üçüncü tarafla
 
 **Güvenlik**
 
-Kişisel Bilgilerinizi bize sağlama konusundaki güveninizi önemsiyorum, bu yüzden ticari olarak kabul edilebilir koruma araçlarını kullanmaya çalışıyoruz. Ancak, internet üzerinden iletimin veya elektronik depolamanın hiçbir yönteminin %100 güvenli ve güvenilir olmadığını ve mutlak güvenliğini garanti edemeyeceğimi unutmayın.
+Paylaştığınız kişisel bilgilerin güvenliğine büyük önem veriyorum. Bu nedenle bilgilerinizi korumak için ticari açıdan kabul edilebilir yöntemler kullanmaya çalışıyoruz. Ancak, internet üzerinden iletimin veya elektronik depolamanın hiçbir yönteminin %100 güvenli ve güvenilir olmadığını ve mutlak güvenliğini garanti edemeyeceğimi unutmayın.
 
 **Diğer Sitelere Bağlantılar**
 
-Bu hizmet, diğer sitelere bağlantılar içerebilir. Üçüncü taraf bir bağlantıya tıklarsanız, o siteye yönlendirileceksiniz. Bu harici sitelerin benim tarafımdan işletilmediğini lütfen unutmayın. Bu nedenle, bu web sitelerinin Gizlilik Politikalarını gözden geçirmenizi şiddetle tavsiye ederim. Herhangi bir üçüncü taraf site veya hizmetin içeriği, gizlilik politikaları veya uygulamaları üzerinde hiçbir kontrolüm yoktur ve sorumluluk kabul etmiyorum.
+Bu hizmet, diğer sitelere bağlantılar içerebilir. Üçüncü taraf bir bağlantıya tıklarsanız, o siteye yönlendirileceksiniz. Bu harici sitelerin benim tarafımdan işletilmediğini lütfen unutmayın. Bu nedenle, bu web sitelerinin Gizlilik Politikalarını gözden geçirmenizi şiddetle tavsiye ederim. Üçüncü taraflara ait sitelerin veya hizmetlerin içeriği, gizlilik politikaları veya uygulamaları konusunda hiçbir sorumluluk kabul etmiyorum.
 
 **Çocukların Gizliliği**
 

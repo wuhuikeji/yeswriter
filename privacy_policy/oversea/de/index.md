@@ -1,10 +1,10 @@
 **Datenschutzerklärung**
 
-DragonNest hat die YesWriter-App als kostenlose App entwickelt. Dieser DIENST wird von DragonNest kostenlos bereitgestellt und ist zur Nutzung wie besehen gedacht.
+DragonNest hat die kostenlose App YesWriter entwickelt und stellt diesen Dienst kostenlos zur Verfügung.
 
 Diese Seite dient dazu, Besucher über meine Richtlinien zur Erfassung, Nutzung und Weitergabe von personenbezogenen Daten zu informieren, falls jemand beschließt, meinen Dienst zu nutzen.
 
-Wenn Sie sich entscheiden, meinen Dienst zu nutzen, stimmen Sie der Erfassung und Nutzung von Informationen im Zusammenhang mit dieser Richtlinie zu. Die von mir erfassten personenbezogenen Daten werden zur Bereitstellung und Verbesserung des Dienstes verwendet. Ich werde Ihre Informationen nicht verwenden oder mit Dritten teilen, außer wie in dieser Datenschutzerklärung beschrieben.
+Wenn Sie sich entscheiden, meinen Dienst zu nutzen, stimmen Sie der Erfassung und Nutzung von Informationen im Zusammenhang mit dieser Richtlinie zu. Die von mir erfassten personenbezogenen Daten werden zur Bereitstellung und Verbesserung des Dienstes verwendet. Außer in den in dieser Datenschutzerklärung beschriebenen Fällen gebe ich Ihre Informationen an niemanden weiter.
 
 Die in dieser Datenschutzerklärung verwendeten Begriffe haben dieselbe Bedeutung wie in unseren Allgemeinen Geschäftsbedingungen, die unter YesWriter zugänglich sind, sofern in dieser Datenschutzerklärung nichts anderes definiert ist.
 
@@ -28,7 +28,7 @@ Link zur Datenschutzerklärung der in der App verwendeten Drittanbieterdienste:
 
 - **Fingerabdruck-Berechtigung**: Wir fordern diese Berechtigung an, wenn Sie ein Fingerabdruck-Passwortschloss einrichten. Nach der Autorisierung können Sie Ihren Fingerabdruck verwenden, um die Anwendung oder Textdateien zu entsperren.
 
-- **Benachrichtigungszugriff**: Wir fordern diese Berechtigung an, wenn Sie die To-Do-Listen-Benachrichtigungsfunktion verwenden. Nach der Autorisierung werden die To-Do-Listen-Einträge in der Benachrichtigungsleiste angezeigt.
+- **Berechtigung zum Senden von Benachrichtigungen**: Wir fordern diese Berechtigung an, wenn Sie die To-Do-Listen-Benachrichtigungsfunktion verwenden. Nach der Autorisierung werden die To-Do-Listen-Einträge in der Benachrichtigungsleiste angezeigt.
 
 - **Lesen des WLAN-Verbindungsstatus**: Einige Funktionen unterscheiden zwischen WLAN- und Mobilfunknetzen, um Datenbackups im WLAN-Modus durchzuführen und Datenvolumen zu sparen.
 
@@ -59,11 +59,11 @@ Ich möchte die Nutzer dieses Dienstes darüber informieren, dass diese Dritten 
 
 **Sicherheit**
 
-Ich schätze Ihr Vertrauen in die Bereitstellung Ihrer personenbezogenen Daten sehr, daher bemühen wir uns, kommerziell akzeptable Mittel zum Schutz dieser Daten zu verwenden. Denken Sie jedoch daran, dass keine Methode der Übertragung über das Internet oder der elektronischen Speicherung zu 100 % sicher und zuverlässig ist, und ich kann deren absolute Sicherheit nicht garantieren.
+Die Sicherheit Ihrer personenbezogenen Daten ist mir sehr wichtig. Daher bemühen wir uns, sie mit wirtschaftlich vertretbaren Mitteln zu schützen. Denken Sie jedoch daran, dass keine Methode der Übertragung über das Internet oder der elektronischen Speicherung zu 100 % sicher und zuverlässig ist, und ich kann deren absolute Sicherheit nicht garantieren.
 
 **Links zu anderen Seiten**
 
-Dieser Dienst kann Links zu anderen Seiten enthalten. Wenn Sie auf einen Link eines Drittanbieters klicken, werden Sie zu dieser Seite weitergeleitet. Bitte beachten Sie, dass diese externen Websites nicht von mir betrieben werden. Daher rate ich Ihnen dringend, die Datenschutzerklärung dieser Websites zu überprüfen. Ich habe keine Kontrolle über den Inhalt, die Datenschutzrichtlinien oder die Praktiken von Websites oder Diensten Dritter und übernehme keine Verantwortung dafür.
+Dieser Dienst kann Links zu anderen Seiten enthalten. Wenn Sie auf einen Link eines Drittanbieters klicken, werden Sie zu dieser Seite weitergeleitet. Bitte beachten Sie, dass diese externen Websites nicht von mir betrieben werden. Daher rate ich Ihnen dringend, die Datenschutzerklärung dieser Websites zu überprüfen. Ich übernehme keine Verantwortung für die Inhalte, Datenschutzrichtlinien oder Praktiken von Websites oder Diensten Dritter.
 
 **Datenschutz von Kindern**
 

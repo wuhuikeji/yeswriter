@@ -4,7 +4,7 @@ Creare attività
 ---
 #### Passaggi
 
-1. Vai alla pagina “Attività”.
+1. Vai alla scheda “Da fare”.
 
 2. Tocca il pulsante “+” in basso a destra.
 

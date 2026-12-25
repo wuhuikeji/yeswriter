@@ -3,12 +3,12 @@
 Trier les dossiers
 ---
 
-Accédez à la page « Dossiers », touchez « Trier par » et sélectionnez la méthode de tri souhaitée.
+Dans l’onglet « Dossier », touchez « Trier par » et choisissez le mode de tri souhaité.
 
 ![](imgs/folder_sorting.png)
 
 #### Tri manuel
 
-Après avoir sélectionné « Tri manuel », touchez à nouveau « Tri manuel », puis faites glisser les dossiers pour ajuster leur ordre.
+Sélectionnez « Tri manuel » dans le menu « Trier par ». Touchez ensuite le bouton de tri manuel qui apparaît dans la barre supérieure, puis faites glisser les dossiers pour les réorganiser.
 
 ![](imgs/folder_sorting1.png)

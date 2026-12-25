@@ -2,7 +2,7 @@
 
 Switch Dark Mode and Theme Color
 ---
-Dark mode provides a more comfortable reading experience and helps reduce eye strain. This feature lets you switch to dark mode and choose a theme color based on your preference.
+Dark mode can make reading more comfortable and easier on your eyes. To help reduce eye strain, choose the display mode and theme color that feel most comfortable for you.
 
 ### Steps
 1. On the main screen, tap Me.

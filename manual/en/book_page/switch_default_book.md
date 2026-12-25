@@ -4,7 +4,7 @@ Set Default Book
 ---
 #### Steps
 
-1. Go to the Latest page.
+1. Go to the Recent page.
 
 2. Tap More.
 
